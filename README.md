@@ -120,3 +120,5 @@ python scripts/make_figures.py
 ```
 
 Raw data stay in `data/raw` (not in the repository); results and figures are in `results`.
+
+Code: MIT licence. Data keep the licences of their sources.

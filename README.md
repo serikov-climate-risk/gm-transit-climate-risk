@@ -12,7 +12,7 @@ This is a research study on open data. **The losses cover commuting trips only, 
 - **Site measures reach a limit, and the limit moves with the climate.** Even with every flooded site protected to the present 1-in-1000 standard, 2.1 thousand GBP a year remains today (21%, shallow water that slows traffic everywhere) and 3.3 thousand in the 2050s (27%): a site built for today's 1-in-100 storm floods in the 2050s 1-in-100 storm, and nothing at site level holds the 2050s 1-in-1000 event.
 - **The risk is concentrated.** Of 1,310 sites with avoidable loss today, the ten most valuable hold 26% of it and the top 50 hold 64% (20% and 54% in the 2050s). The most valuable single site is worth about 300 GBP a year to commuters, so commuter time alone justifies only cheap measures; freight, other trip purposes and asset damage are outside the model.
 - **Planning for one climate is costly when the other one comes.** A plan optimised for today's maps loses 1.7 to 2.3 thousand GBP a year against the best plan if the 2050s climate arrives, and a plan for the 2050s loses 1.6 to 2.0 thousand if it does not (site costs of 10 to 50 GBP per year). The stochastic plan (both climates at 50%) keeps the largest regret at 0.5 to 0.9 thousand and the minimax regret plan at 0.4 to 0.65 thousand, with almost the same expected cost.
-- **The two climates call for different sites and standards.** At 25 GBP per site, the plans for today and for the 2050s share 54 of 80 and 89 sites; at 50 GBP, 19 of 48 and 38. Only the 2050s plan uses the higher 1-in-1000 standard (54 sites at 10 GBP).
+- **The two climates call for different sites and standards.** At 25 GBP per site, the plans for today and for the 2050s share 54 of 80 and 89 sites; at 50 GBP, 19 of 48 and 38. Of the two single-climate plans, only the 2050s plan uses the higher 1-in-1000 standard (54 sites at 10 GBP).
 - **Knowing the climate in advance would be worth 0.4 to 0.6 thousand GBP a year** (expected value of perfect information, site costs of 10 to 50 GBP), 5% to 7% of the expected cost of the stochastic plan.
 - **Heat costs more than floods, and the range is wide.** The Metrolink restricts speeds above 30°C. On ERA5 temperatures for 1991-2025, restrictions cost commuters about 10 thousand GBP a year; in 2041-2050 the median of seven high-resolution climate models is 31 thousand (18 to 151 thousand), because one hot day slows the whole tram network while a flood hits one storm cell.
 
@@ -57,21 +57,21 @@ Adaptation plans, evaluated on the re-solved network; site cost per year at the 
 
 | Site cost (GBP/yr) | Plan | Sites (1-in-1000) | Total, today | Total, 2050s | Largest regret |
 |---|---|---|---:|---:|---:|
-| 10 | for today | 154 (0) | 4.68 | 10.04 | 2.26 |
+| 10 | for today | 154 (0) | 4.67 | 10.04 | 2.26 |
 | 10 | for the 2050s | 153 (54) | 6.68 | 7.77 | 2.01 |
-| 10 | stochastic | 163 (7) | 4.98 | 8.30 | 0.52 |
+| 10 | stochastic | 163 (7) | 4.98 | 8.29 | 0.52 |
 | 10 | minimax regret | 160 (15) | 5.09 | 8.20 | 0.43 |
 | 25 | for today | 80 (0) | 6.29 | 11.83 | 2.06 |
 | 25 | for the 2050s | 89 (3) | 8.23 | 9.78 | 1.94 |
 | 25 | stochastic | 101 (0) | 6.91 | 10.30 | 0.62 |
-| 25 | minimax regret | 101 (0) | 6.90 | 10.32 | 0.61 |
+| 25 | minimax regret | 101 (0) | 6.89 | 10.32 | 0.61 |
 | 50 | for today | 48 (0) | 7.88 | 13.15 | 1.67 |
-| 50 | for the 2050s | 38 (0) | 9.52 | 11.48 | 1.64 |
-| 50 | stochastic | 35 (0) | 8.75 | 11.60 | 0.88 |
+| 50 | for the 2050s | 38 (0) | 9.51 | 11.48 | 1.64 |
+| 50 | stochastic | 35 (0) | 8.75 | 11.60 | 0.87 |
 | 50 | minimax regret | 30 (0) | 8.53 | 11.99 | 0.65 |
 | 100 | for today | 12 (0) | 9.16 | 13.16 | 1.13 |
 | 100 | for the 2050s | 7 (0) | 9.49 | 12.03 | 0.33 |
-| 100 | stochastic | 5 (0) | 9.23 | 12.22 | 0.19 |
+| 100 | stochastic | 5 (0) | 9.22 | 12.22 | 0.19 |
 
 At 250 GBP per site no site is worth protecting for commuters alone (9.75 and 12.42 thousand GBP without measures). Expected value of perfect information on the climate: 0.41, 0.57, 0.50 and 0.13 thousand GBP per year at site costs of 10, 25, 50 and 100.
 
@@ -82,7 +82,7 @@ Heat, expected annual loss from Metrolink restrictions (thousand GBP per year; o
 | 30°C / 34°C | 10 | 31 | 18 to 151 |
 | 29°C / 33°C | 21 | 59 | 36 to 220 |
 
-ERA5 smooths the urban maximum (30.1°C on the hottest day of the August 2022 spell), hence the lower thresholds as a check. Restriction days rise from 0.17 a year to between 0.35 and 3.0 a year across the models (30°C threshold).
+ERA5 smooths the urban maximum (30.1°C on the hottest day of the August 2022 spell), hence the lower thresholds as a check. Restriction days rise from 0.17 a year to between 0.34 and 3.0 a year across the models (30°C threshold).
 
 Files: `results/flooded_network.csv`, `results/events_*.csv` (every event), `results/plans.csv`, `results/plan_sites.csv` (the sites of each plan), `results/mode_choice.csv`, `results/heat.csv`.
 
